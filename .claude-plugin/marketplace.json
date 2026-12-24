@@ -1,0 +1,15 @@
+{
+  "name": "0xbri3t",
+  "description": "Skills for coding agents, sorted by category",
+  "owner": { "name": "0xbri3t", "url": "https://github.com/0xbri3t" },
+  "plugins": [
+    {
+      "name": "design",
+      "description": "Skills for designing, building and publishing interfaces",
+      "category": "design",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/design/ui-ux-design"]
+    }
+  ]
+}
