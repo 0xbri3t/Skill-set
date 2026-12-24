@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" role="img" aria-label="Skill-set">
+  <title>Skill-set</title>
+  <defs>
+    <linearGradient id="foam" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#2d382f"/>
+      <stop offset="1" stop-color="#1b221d"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7d8a86"/>
+      <stop offset="0.4" stop-color="#e3e9e6"/>
+      <stop offset="1" stop-color="#66726e"/>
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#cfc8b2"/>
+      <stop offset="0.35" stop-color="#f6f2e6"/>
+      <stop offset="1" stop-color="#b3ab93"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7"/>
+      <feColorMatrix values="0 0 0 0 0.85  0 0 0 0 0.95  0 0 0 0 0.87  0.55 0 0 0 -0.2"/>
+    </filter>
+    <!-- Turns the flat letters into cuts: a foam wall on the lit side, then its shadow on the floor -->
+    <filter id="cut" filterUnits="userSpaceOnUse" x="0" y="0" width="1600" height="480" color-interpolation-filters="sRGB">
+      <!-- Three doubling steps sweep the edge, so the wall is continuous at corners -->
+      <feOffset in="SourceAlpha" dx="0.570" dy="1.570"/>
+      <feComposite in2="SourceAlpha" operator="in" result="a"/>
+      <feOffset in="a" dx="1.140" dy="3.140"/>
+      <feComposite in2="a" operator="in" result="b"/>
+      <feOffset in="b" dx="2.290" dy="6.290"/>
+      <feComposite in2="b" operator="in" result="floor"/>
+      <feFlood flood-color="#0d120f"/>
+      <feComposite in2="SourceAlpha" operator="in"/>
+      <feComposite in2="floor" operator="out" result="wall"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6"/>
+      <feOffset dx="8" dy="22" result="soft"/>
+      <feFlood flood-color="#5e3500" flood-opacity="0.75"/>
+      <feComposite in2="SourceAlpha" operator="in"/>
+      <feComposite in2="soft" operator="out" result="shade"/>
+      <feMerge>
+        <feMergeNode in="SourceGraphic"/>
+        <feMergeNode in="shade"/>
+        <feMergeNode in="wall"/>
+      </feMerge>
+    </filter>
+    <filter id="cast" x="-60%" y="-10%" width="240%" height="125%">
+      <feDropShadow dx="5" dy="7" stdDeviation="3" flood-color="#4a2900" flood-opacity="0.6"/>
+    </filter>
+    <clipPath id="tray"><rect width="1600" height="480" rx="28"/></clipPath>
+    <clipPath id="slots">
+      <circle cx="508" cy="118" r="33"/>
+      <rect x="572" y="74" width="52" height="322" rx="26"/>
+      <rect x="662" y="74" width="52" height="322" rx="26"/>
+    </clipPath>
+    <!-- One router bit, one pass per letter -->
+    <g id="word" fill="none" stroke-width="52" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M212 200H138.500a42.500 42.500 0 0 0 0 85H173.500a42.500 42.500 0 0 1 0 85H100"/>
+      <path d="M306 100V370M414 200L306 300M352 262L418 370"/>
+      <path d="M508 200V370"/>
+      <path d="M598 100V370"/>
+      <path d="M688 100V370"/>
+      <path d="M778 285H858"/>
+      <path d="M1064 200H990.500a42.500 42.500 0 0 0 0 85H1025.500a42.500 42.500 0 0 1 0 85H952"/>
+      <path d="M1158 285H1308V275a75 75 0 0 0-150 0V295a75 75 0 0 0 75 75H1296"/>
+      <path d="M1442 122V322a48 48 0 0 0 48 48H1503M1398 200H1503"/>
+      <path d="M508 118h.01" stroke-width="66"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#tray)">
+    <rect width="1600" height="480" fill="url(#foam)"/>
+    <rect width="1600" height="480" filter="url(#grain)" opacity="0.5"/>
+    <g transform="translate(0 5)">
+      <use href="#word" stroke="#4c5b4f" transform="translate(1 2.500)"/>
+      <g filter="url(#cut)"><use href="#word" stroke="#f0b323"/></g>
+
+      <g clip-path="url(#slots)">
+        <g filter="url(#cast)">
+          <circle cx="508" cy="121" r="22" fill="url(#steel)"/>
+          <circle cx="508" cy="121" r="17.500" fill="#59655f"/>
+          <path d="M508 108.500l10.800 6.250v12.500L508 133.500l-10.800-6.250v-12.500z" fill="#141a16"/>
+        </g>
+
+        <g filter="url(#cast)">
+          <path d="M583 152H590V346H583z" fill="#1f5a3f"/>
+          <path d="M590 152H606V346H590z" fill="#2f7a57"/>
+          <path d="M606 152H613V346H606z" fill="#194a34"/>
+          <path d="M598 104L583 154Q586.500 144 590 154Q598 141 606 154Q609.500 144 613 154z" fill="#ecd3a6"/>
+          <path d="M598 104L593.200 120Q598 124 602.800 120z" fill="#232a25"/>
+          <path d="M583 344H613V364H583z" fill="url(#steel)"/>
+          <path d="M583 350H613M583 357.500H613" stroke="#4d5854" stroke-width="1.500"/>
+          <path d="M583 364H613V376a8 8 0 0 1-8 8H591a8 8 0 0 1-8-8z" fill="#c4614c"/>
+        </g>
+
+        <g filter="url(#cast)">
+          <path d="M682 104H694L696 124L692.500 136V252H683.500V136L680 124z" fill="url(#steel)"/>
+          <path d="M678 250H698L700 264H676z" fill="#59655f"/>
+          <path d="M676 262H700Q706 270 706 284Q702 296 705 312V366a18 18 0 0 1-18 18H689a18 18 0 0 1-18-18V312Q674 296 670 284Q670 270 676 262z" fill="url(#ivory)"/>
+          <path d="M680 318V366M688 318V370M696 318V366" stroke="#8f8770" stroke-width="2.500" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
