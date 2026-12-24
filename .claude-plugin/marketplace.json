@@ -9,7 +9,7 @@
       "category": "design",
       "source": "./",
       "strict": false,
-      "skills": ["./skills/design/ui-ux-design"]
+      "skills": ["./skills/design/ui-ux-design", "./skills/design/mobile-app-design"]
     }
   ]
 }

@@ -1,6 +1,6 @@
 ---
 name: ui-ux-design
-description: Use when designing, building, restyling or reviewing a website, landing page, app screen, component or animation, when an interface looks generic, vibe-coded or AI-made, when motion feels slow, shaky or cheap, or before publishing a site.
+description: Use when designing, building, restyling or reviewing a website, landing page, web app screen, component or animation, when an interface looks generic, vibe-coded or AI-made, when motion feels slow, shaky or cheap, or before publishing a site.
 ---
 
 # UI and UX design
