@@ -26,10 +26,16 @@ them.
 
 | The work includes | Read |
 |---|---|
-| Any interface | [references/visual-polish.md](references/visual-polish.md) |
-| Anything that moves, opens, swaps or responds to a press | [references/motion.md](references/motion.md) |
+| Any interface | [references/visual-polish.md](references/visual-polish.md) and [references/motion.md](references/motion.md) |
 | A hero, landing page, portfolio or special effect | [references/hero-and-effects.md](references/hero-and-effects.md) |
 | A site that will be public | [references/launch-checklist.md](references/launch-checklist.md) |
+
+Build these in from the start, without waiting to be asked:
+
+| The page is | Build in |
+|---|---|
+| A landing page, home page or portfolio | An opening, a text reveal, one signature effect, and interface motion |
+| A dashboard, web app or form | Interface motion: press, open and close, step changes, loading, success |
 
 ## 3. Use it in a real browser
 
@@ -45,8 +51,20 @@ Fix what you find, then check again.
 
 ## 4. Report
 
-State what you checked and what you could not check. For a public site, the report includes this
-table with one row for every line of the launch checklist:
+State what you checked and what you could not check. Every report includes this table, with one row
+for each thing section 2 says to build in:
+
+| Built in | What it does |
+|---|---|
+| Opening | Expanding hero, 900ms, once per session |
+| Text reveal | Left out: the user asked for a still headline |
+| Signature effect | Image accordion in "Our breads", opens on tap on a phone |
+| Interface motion | Press on buttons, menu grows from its trigger, steps slide |
+
+"Left out" always carries its reason.
+
+For a public site, the report also includes this table with one row for every line of the launch
+checklist:
 
 | Item | Status |
 |---|---|
@@ -59,6 +77,7 @@ on the site.
 
 ## Often missed, even in good work
 
+- A landing page with no opening, and nothing about it in the report
 - Ten or more font sizes, because each section set its own
 - No terms page, 404 page, `sitemap.xml` or `robots.txt`
 - Forms with no consent and no spam protection

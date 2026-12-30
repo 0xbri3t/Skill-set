@@ -13,8 +13,9 @@
    stack. For example: title bottom left, text right of centre, button bottom right. Keep them on
    shared margins so they look placed. Try several layouts and compare.
 7. **Keep the header simple:** logo and links.
-8. **Optional: a short preloader**, so the page does not pop in. See the limits below.
-9. **Reveal the text** with a mask and a good ease-out as soon as the page is ready.
+8. **Add an opening**, so the page does not pop in. Pick one from the table below and keep to its
+   limits.
+9. **Reveal the text** with a mask and a good ease-out as the opening ends.
 10. **Optional: a media switch**, small thumbnails that change the full background.
 11. **Compose the phone version** as its own layout. It must look as good, not only fit.
 
@@ -30,7 +31,7 @@
 | Logo reveal | Letters slide into place, then the logo moves up and uncovers the page |
 | Circular reveal | A circle opens onto the hero, with a subtle text animation |
 
-### Limits for preloaders and reveals
+### Limits for openings and reveals
 
 - The content is in the HTML and readable with JavaScript off. Use CSS keyframes that end in the
   natural state, never a class that JavaScript must add before the text shows.
@@ -57,8 +58,8 @@ Start from the person on the other side of the screen, then fill in this sentenc
 
 > In this section the visitor needs ___. The effect helps them ___. On a phone, ___ is still easy.
 
-If you cannot fill it in, leave the effect out. If it distracts from buying or complicates a
-booking, remove it. One signature effect per page is enough.
+If you cannot fill it in, or the effect gets in the way of buying or booking, choose another one
+from the table. A landing page, home page or portfolio has one signature effect.
 
 The strongest effects use **direct manipulation**: the page moves when the visitor moves.
 
