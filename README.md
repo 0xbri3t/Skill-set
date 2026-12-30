@@ -39,6 +39,14 @@ Run these inside Claude Code:
 | [ui-ux-design](skills/design/ui-ux-design/SKILL.md) | Designing, building or reviewing websites and web apps so they do not look AI-made. Covers visual polish, motion values, heroes and effects, and a checklist before you publish. |
 | [mobile-app-design](skills/design/mobile-app-design/SKILL.md) | Designing, building or reviewing iOS and Android apps that feel native and do not look AI-made. Covers navigation, states, forms, permissions, look and motion, Expo code, and a checklist for both stores. |
 
+### ui-ux-design, before and after
+
+The same plain page before and after the skill, with the same clicks.
+
+<img src="assets/ui-ux-design-browse.webp" alt="Left, a plain record shop page with no motion. Right, the same page after the skill: an opening, records that slide when sorted, and a sleeve that opens into a detail view." width="100%">
+
+<img src="assets/ui-ux-design-basket.webp" alt="Left, records are added and reserved with no feedback. Right, records fly to the basket, the total rolls, the error appears next to its field and a check confirms the reservation." width="100%">
+
 ## Add a skill
 
 1. Put it in `skills/<category>/<skill-name>/SKILL.md`. The folder name and the `name` field match.
