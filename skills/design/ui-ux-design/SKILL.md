@@ -21,6 +21,8 @@ them.
 4. **One signature.** Choose the one thing people will remember. Everything else stays quiet.
 5. **Visuals.** Use the user's photos and videos first. Without them, draw in SVG or offer image
    generation. Ask before you run a 3D render or any other long GPU job on the user's computer.
+6. **Before.** When the page already exists, capture it now, before the first edit. The report needs
+   it: see [references/before-and-after.md](references/before-and-after.md).
 
 ## 2. Read the reference for the job
 
@@ -64,6 +66,11 @@ in the report are the ones from this check.
 
 ## 5. Report
 
+The report is a page with pictures, made as
+[references/before-and-after.md](references/before-and-after.md) says: before on the left, after on
+the right, a still for a change you can see at rest and a GIF for anything that moves. The work is
+not finished until the user can open it.
+
 State what you checked and what you could not check. Every report includes this table, with one row
 for each thing section 2 says to build in:
 
@@ -97,6 +104,7 @@ on the site.
 ## Often missed, even in good work
 
 - A landing page with no opening, and nothing about it in the report
+- A report in words only, or no picture of the page as it was before
 - Ten or more font sizes, because each section set its own
 - No terms page, 404 page, `sitemap.xml` or `robots.txt`
 - Forms with no consent and no spam protection
