@@ -49,7 +49,20 @@ Screenshots are not enough. At 375px and 1280px wide:
 
 Fix what you find, then check again.
 
-## 4. Report
+## 4. Go back through the references
+
+Open each reference you used and take its rules one at a time, every bullet and table row:
+
+1. Find every place on the page where the rule applies. A press rule applies to every button, not
+   only to the main one.
+2. Try it there in the browser. Reading the code does not count.
+3. Fix it, then move to the next rule.
+
+Whoever built the page overlooks its gaps. If you can start another agent, give it only the page
+and the references, have it list every rule that is not followed, and fix what it finds. The numbers
+in the report are the ones from this check.
+
+## 5. Report
 
 State what you checked and what you could not check. Every report includes this table, with one row
 for each thing section 2 says to build in:
@@ -62,6 +75,12 @@ for each thing section 2 says to build in:
 | Interface motion | Press on buttons, menu grows from its trigger, steps slide |
 
 "Left out" always carries its reason.
+
+It also includes the result of section 4, with one row for each reference:
+
+| Reference | Followed | No place for it | Not followed |
+|---|---|---|---|
+| Motion | 18 | 6: no tooltips, no dragging | 1: digits do not roll, the total changes all day |
 
 For a public site, the report also includes this table with one row for every line of the launch
 checklist:

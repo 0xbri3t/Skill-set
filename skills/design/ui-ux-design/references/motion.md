@@ -4,7 +4,7 @@
 
 | The thing is | Then |
 |---|---|
-| Moved by the keyboard (arrow keys, shortcuts, command palette) | No animation. A transition reads as lag. |
+| Moved by the keyboard (arrow keys, shortcuts, Escape, command palette) | No animation. A transition reads as lag. `scroll-behavior: smooth` also slows down Tab, so scroll smoothly only on a click. |
 | Used all day (rows, lists, toolbars) | Instant state change, no hover transition. The more it is used, the less it animates. |
 | The next tooltip after one is already open | No delay, no animation. The user already waited once. |
 | Anything else | Animate it if the motion shows where it came from, where it went, or that it worked. |
@@ -13,10 +13,10 @@
 
 | Situation | Do this |
 |---|---|
-| Button press | `scale: 0.97` on `:active` |
+| Button press | `scale: 0.97` on `:active`, on every button: steppers, rows, icons and links that act as buttons |
 | Menu, popover or dialog appears | From `scale: 0.95; opacity: 0`. Never from `scale(0)`, which comes from nowhere. |
 | Popover or dropdown origin | Grow from the trigger: `transform-origin` at the button. Radix: `var(--radix-popover-content-transform-origin)`, `var(--radix-dropdown-menu-content-transform-origin)`. Base UI: `var(--transform-origin)`. |
-| Duration | Under 300ms for UI. 180ms on a select feels better than 400ms. |
+| Duration | Under 300ms for UI. 180ms on a select feels better than 400ms. The signature effect and objects that travel across the page may take up to 500ms. |
 | Entering or leaving | `ease-out`. Never `ease-in`: same duration, feels slower. |
 | Moving across the screen | `ease-in-out`. Never `linear`: things speed up and slow down like a car. |
 | Curve | Custom over built-in, for example `cubic-bezier(0.645, 0.045, 0.355, 1)` for ease-in-out |
