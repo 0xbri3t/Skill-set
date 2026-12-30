@@ -41,11 +41,13 @@ Run these inside Claude Code:
 ## Add a skill
 
 1. Put it in `skills/<category>/<skill-name>/SKILL.md`. The folder name and the `name` field match.
-2. Add a row for it to its category table in this README.
-3. Add its path to the plugin with the same name as the category in
+2. Start the description with "Use when" and say when the skill applies, not what is in it.
+3. Keep `SKILL.md` to the steps and move the detail to `references/`, linked from `SKILL.md`. A
+   reference of more than 100 lines opens with a `## Contents` list.
+4. Make it stand on its own, with no links outside the skill.
+5. Add it to its category table in this README, and to the plugin of the same name in
    [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json).
-4. Run `python3 scripts/check.py`. It reports anything missing in steps 1 to 3, broken links and
-   local file paths. After `prek install` it also runs before each commit.
+6. Run `python3 scripts/check.py`. After `prek install` it also runs before each commit.
 
 ## License
 
