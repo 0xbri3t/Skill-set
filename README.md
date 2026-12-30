@@ -1,29 +1,34 @@
 <img src="assets/banner.svg" alt="Skill-set" width="100%">
 
-My skills for coding agents, sorted by category. Each skill is a folder
-with a `SKILL.md` that your agent reads when a task calls for it.
+My skills for coding agents, sorted by category. Each skill is a folder with a `SKILL.md` that your
+agent reads when a task calls for it.
 
 ## Install
 
-Pick from the whole library:
-
 ```sh
-npx skills add 0xbri3t/Skill-set
+npx skills add 0xbri3t/Skill-set -g
 ```
 
-Or take one skill by name:
+Choose the skills and the agents you use. It works with Claude Code, Codex, Cursor, Gemini CLI,
+GitHub Copilot, OpenCode and many more, and only needs Node.js. `-g` adds the skill to every project.
+Leave it out to add it only to the one you are in.
 
-```sh
-npx skills add 0xbri3t/Skill-set --skill ui-ux-design
+Then open a new session and ask as you normally would. To be sure a skill is used, name it:
+
+```text
+Use ui-ux-design to improve the pricing page.
 ```
 
-The installer works with Claude Code, Codex, Cursor and other agents. Add `-g` to have the skill in
-every project, and run `npx skills update` to get new versions.
+| To | Run |
+|---|---|
+| Install one skill without questions | `npx skills add 0xbri3t/Skill-set --skill ui-ux-design -g -y` |
+| Get new versions | `npx skills update -g` |
+| Remove a skill | `npx skills remove ui-ux-design -g` |
 
 <details>
-<summary>Install a whole category as a Claude Code plugin</summary>
+<summary>Install as a Claude Code plugin instead</summary>
 
-Run these inside Claude Code:
+Run these inside Claude Code. The plugin brings every skill in the category:
 
 ```text
 /plugin marketplace add 0xbri3t/Skill-set
@@ -42,6 +47,10 @@ Run these inside Claude Code:
 ### ui-ux-design, before and after
 
 The same plain page before and after the skill, with the same clicks.
+
+The skill checks its work in a browser and records this kind of comparison for you. For that, your
+agent needs a browser it can control, such as Playwright, and `ffmpeg` for the GIFs. Without `ffmpeg`
+the report uses still images.
 
 <img src="assets/ui-ux-design-browse.webp" alt="Left, a plain record shop page with no motion. Right, the same page after the skill: an opening, records that slide when sorted, and a sleeve that opens into a detail view." width="100%">
 
