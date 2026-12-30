@@ -21,10 +21,19 @@ def check_skill(folder: Path) -> list[str]:
         problems.append("name must match the folder, in lowercase with hyphens")
     if not 1 <= len(fields.get("description", "")) <= 1024:
         problems.append("description must be on one line, 1 to 1024 characters")
+    if not fields.get("description", "").startswith("Use when "):
+        problems.append("description must start with 'Use when'")
     for file in folder.rglob("*.md"):
         body = file.read_text()
         if re.search(r"/(Users|home)/\w", body):
             problems.append(f"{file.name} contains a local file path")
+        if re.search(r"https?://", body):
+            problems.append(f"{file.name} links outside the skill")
+        lines = body.count("\n")
+        if lines > 500:
+            problems.append(f"{file.name} has {lines} lines, more than 500")
+        if lines > 100 and file.name != "SKILL.md" and "\n## Contents\n" not in body:
+            problems.append(f"{file.name} has more than 100 lines and no '## Contents'")
         for link in re.findall(r"\]\((?!\w+:|#)([^)#\s]+)", body):
             if not (file.parent / link).exists():
                 problems.append(f"{file.name} links to missing {link}")
