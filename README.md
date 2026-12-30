@@ -42,8 +42,6 @@ Run these inside Claude Code. The plugin brings every skill in the category:
 | Skill | Use it for |
 |---|---|
 | [ui-ux-design](skills/design/ui-ux-design/SKILL.md) | Designing, building or reviewing websites and web apps so they do not look AI-made. Covers visual polish, motion values, heroes and effects, and a checklist before you publish. Ends with a before and after report you can share. |
-| [mobile-app-design](skills/design/mobile-app-design/SKILL.md) | Designing, building or reviewing iOS and Android apps that feel native and do not look AI-made. Covers navigation, states, forms, permissions, look and motion, Expo code, and a checklist for both stores. |
-
 ### ui-ux-design, before and after
 
 The same plain page before and after the skill, with the same clicks.
